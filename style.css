@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f9f2;
+    color: #333;
+}
+
+header {
+    background-color: #176b4a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    background-color: #dcefd7;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    color: #176b4a;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin: 12px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #176b4a;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #176b4a;
+    margin-bottom: 20px;
+}
+
+#search {
+    width: 80%;
+    max-width: 450px;
+    padding: 12px;
+    margin: 20px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+#foodList {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.food-card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.food-card h3 {
+    color: #176b4a;
+    margin-bottom: 15px;
+}
+
+.food-card p {
+    margin: 10px;
+}
+
+button {
+    background: #176b4a;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover, .btn:hover {
+    background: #104d35;
+}
+
+form {
+    max-width: 450px;
+    margin: auto;
+}
+
+form input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+footer {
+    background: #176b4a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
